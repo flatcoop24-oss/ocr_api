@@ -1,0 +1,9 @@
+services:
+  api:
+    build: .
+    environment:
+      OCR_BACKEND: ${OCR_BACKEND:-paddle_vl}
+      OCR_MAX_UPLOAD_BYTES: ${OCR_MAX_UPLOAD_BYTES:-20971520}
+    ports:
+      - "8000:8000"
+    restart: unless-stopped

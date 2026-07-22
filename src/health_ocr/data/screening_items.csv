@@ -1,0 +1,19 @@
+item_code,display_name,value_type,canonical_unit,aliases
+HEIGHT,신장,NUMERIC,cm,키|height
+WEIGHT,체중,NUMERIC,kg,몸무게|weight
+WAIST_CIRCUMFERENCE,허리둘레,NUMERIC,cm,복부둘레|waist circumference
+BMI,체질량지수,NUMERIC,kg/m2,체질량 지수|body mass index
+SYSTOLIC_BP,수축기혈압,NUMERIC,mmHg,최고혈압|수축기 혈압|sbp
+DIASTOLIC_BP,이완기혈압,NUMERIC,mmHg,최저혈압|이완기 혈압|dbp
+FASTING_GLUCOSE,공복혈당,NUMERIC,mg/dL,공복 혈당|공복혈장포도당|공복 혈장 포도당|fpg
+TOTAL_CHOLESTEROL,총콜레스테롤,NUMERIC,mg/dL,총 콜레스테롤|total cholesterol
+HDL_CHOLESTEROL,HDL콜레스테롤,NUMERIC,mg/dL,hdl|hdl 콜레스테롤
+LDL_CHOLESTEROL,LDL콜레스테롤,NUMERIC,mg/dL,ldl|ldl 콜레스테롤
+TRIGLYCERIDES,중성지방,NUMERIC,mg/dL,tg|트리글리세라이드|triglycerides
+HEMOGLOBIN,혈색소,NUMERIC,g/dL,헤모글로빈|hemoglobin
+AST,AST,NUMERIC,U/L,sgot|aspartate aminotransferase
+ALT,ALT,NUMERIC,U/L,sgpt|alanine aminotransferase
+GAMMA_GTP,감마GTP,NUMERIC,U/L,감마gtp|γgtp|ggt|gamma gtp
+SERUM_CREATININE,혈청크레아티닌,NUMERIC,mg/dL,크레아티닌|serum creatinine|creatinine
+EGFR,eGFR,NUMERIC,mL/min/1.73m2,사구체여과율|estimated glomerular filtration rate
+URINE_PROTEIN,요단백,CODE,,단백뇨|소변단백|urine protein
